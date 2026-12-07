@@ -1,6 +1,8 @@
-[color=#ff3333][size=4][b]WARNING: This mod is fan-made and unofficial. It contains no reverse engineering and does not enable any online functions.[/b][/size][/color]
+[quote][color=#ff2222][size=5][b]WARNING: THIS MOD IS FAN-MADE AND UNOFFICIAL. IT CONTAINS NO REVERSE ENGINEERING AND DOES NOT ENABLE ANY ONLINE FUNCTIONS.[/b][/size][/color][/quote]
 
 [size=5][b]CryHook — Far Cry 3 & Blood Dragon (DX11 + DX9)[/b][/size]
+[img]https://raw.githubusercontent.com/akaSensin/Cryhook-Mod-menu-for-Far-cry-3-Far-cry-3-blood-dragon/main/Docs/Screenshots/Far%20cry%20In%20game%20test.png[/img]
+[img]https://raw.githubusercontent.com/akaSensin/Cryhook-Mod-menu-for-Far-cry-3-Far-cry-3-blood-dragon/main/Docs/Screenshots/Far%20cry%203%20blood%20dragon%20In%20game%20test.png[/img]
 [b]Made by sensin or akasensin on GitHub[/b]
 [url=https://bio.site/Sensin.mod]https://bio.site/Sensin.mod[/url] | [url=https://github.com/akaSensin]GitHub[/url] | [url=https://www.nexusmods.com/profile/Itssensin/mods]Nexus Mods[/url]
 
@@ -41,6 +43,7 @@ It automatically detects whether you run [b]farcry3_d3d11.exe / fc3_blooddragon_
 [*]Download and extract [b]dinput8.dll[/b] into your [i]Far Cry 3\bin\[/i] (or [i]Far Cry 3 - Blood Dragon\bin\[/i]) folder.
 [*]Launch the game normally.
 [*]Press [b]Insert[/b] in-game to open or close the Mod Menu.
+[*][b]Blood Dragon Black Screen Fix[/b]: If you run [i]fc3_blooddragon.exe[/i] or [i]fc3_blooddragon_d3d11.exe[/i] and see a black screen, press [b]Alt + Enter[/b] to clear it.
 [/list]
 
 [size=4][b]Default Hotkeys[/b][/size]

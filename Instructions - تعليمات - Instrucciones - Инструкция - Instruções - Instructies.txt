@@ -1,0 +1,46 @@
+================================================================================
+CryHook — Installation Instructions (6 Languages)
+Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
+================================================================================
+
+[ENGLISH]
+- One single file (dinput8.dll) works for BOTH Far Cry 3 and Far Cry 3: Blood Dragon.
+- Far Cry 3: Copy "dinput8.dll" into "Far Cry 3\bin\" (next to farcry3.exe / farcry3_d3d11.exe).
+- Blood Dragon: Copy the SAME "dinput8.dll" into "Far Cry 3 - Blood Dragon\bin\" (next to fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
+- Press INSERT in-game to open/close the mod menu.
+- Blood Dragon Black Screen Fix: If you launch fc3_blooddragon.exe or fc3_blooddragon_d3d11.exe and see a black screen, press ALT + ENTER so the black screen goes away.
+
+[العامية المصرية / EGYPTIAN ARABIC]
+- ملف واحد بس (dinput8.dll) بيشتغل على لعبتين: Far Cry 3 و Far Cry 3: Blood Dragon.
+- لـ Far Cry 3: انسخ ملف "dinput8.dll" وحطه جوا فولدر "Far Cry 3\bin\" (جنب farcry3.exe / farcry3_d3d11.exe).
+- لـ Blood Dragon: انسخ نفس ملف "dinput8.dll" وحطه جوا فولدر "Far Cry 3 - Blood Dragon\bin\" (جنب fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
+- دوس INSERT جوا اللعبة عشان تفتح وتقفل قائمة المود.
+- حل الشاشة السودا في Blood Dragon: لو شغلت اللعبة بـ fc3_blooddragon.exe أو fc3_blooddragon_d3d11.exe وظهرتلك شاشة سودا، دوس ALT + ENTER والشاشة السودا هتروح.
+
+[ESPAÑOL / SPANISH]
+- Un solo archivo (dinput8.dll) funciona para AMBOS juegos: Far Cry 3 y Far Cry 3: Blood Dragon.
+- Far Cry 3: Copia "dinput8.dll" en "Far Cry 3\bin\" (junto a farcry3.exe / farcry3_d3d11.exe).
+- Blood Dragon: Copia el MISMO "dinput8.dll" en "Far Cry 3 - Blood Dragon\bin\" (junto a fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
+- Pulsa INSERT en el juego para abrir/cerrar el menú.
+- Pantalla negra en Blood Dragon: Si inicias fc3_blooddragon.exe o fc3_blooddragon_d3d11.exe y ves una pantalla negra, pulsa ALT + ENTER para solucionarlo.
+
+[РУССКИЙ / RUSSIAN]
+- Один файл (dinput8.dll) подходит для ОБЕИХ игр: Far Cry 3 и Far Cry 3: Blood Dragon.
+- Far Cry 3: Скопируйте "dinput8.dll" в папку "Far Cry 3\bin\" (рядом с farcry3.exe / farcry3_d3d11.exe).
+- Blood Dragon: Скопируйте ТОТ ЖЕ "dinput8.dll" в папку "Far Cry 3 - Blood Dragon\bin\" (рядом с fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
+- Нажмите INSERT в игре, чтобы открыть/закрыть меню мода.
+- Чёрный экран в Blood Dragon: Если при запуске fc3_blooddragon.exe или fc3_blooddragon_d3d11.exe появляется чёрный экран, нажмите ALT + ENTER.
+
+[PORTUGUÊS / PORTUGUESE]
+- Um único arquivo (dinput8.dll) funciona para AMBOS os jogos: Far Cry 3 e Far Cry 3: Blood Dragon.
+- Far Cry 3: Copie "dinput8.dll" para "Far Cry 3\bin\" (ao lado de farcry3.exe / farcry3_d3d11.exe).
+- Blood Dragon: Copie o MESMO "dinput8.dll" para "Far Cry 3 - Blood Dragon\bin\" (ao lado de fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
+- Pressione INSERT no jogo para abrir/fechar o menu.
+- Tela preta no Blood Dragon: Se abrir fc3_blooddragon.exe ou fc3_blooddragon_d3d11.exe e aparecer uma tela preta, pressione ALT + ENTER para resolver.
+
+[NEDERLANDS / DUTCH]
+- Eén enkel bestand (dinput8.dll) werkt voor BEIDE games: Far Cry 3 en Far Cry 3: Blood Dragon.
+- Far Cry 3: Kopieer "dinput8.dll" naar "Far Cry 3\bin\" (naast farcry3.exe / farcry3_d3d11.exe).
+- Blood Dragon: Kopieer HETZELFDE "dinput8.dll" naar "Far Cry 3 - Blood Dragon\bin\" (naast fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
+- Druk in-game op INSERT om het modmenu te openen/sluiten.
+- Zwart scherm in Blood Dragon: Als je fc3_blooddragon.exe of fc3_blooddragon_d3d11.exe start en een zwart scherm ziet, druk dan op ALT + ENTER om het op te lossen.

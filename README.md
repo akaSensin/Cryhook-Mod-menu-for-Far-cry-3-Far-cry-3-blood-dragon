@@ -1,6 +1,10 @@
-<p style="color: #ff3333; font-weight: bold;">WARNING: This mod is fan-made and unofficial. It contains no reverse engineering and does not enable any online functions.</p>
+> [!CAUTION]
+> **WARNING: THIS MOD IS FAN-MADE AND UNOFFICIAL. IT CONTAINS NO REVERSE ENGINEERING AND DOES NOT ENABLE ANY ONLINE FUNCTIONS.**
 
 # CryHook — Far Cry 3 & Blood Dragon (DX11 + DX9)
+
+![CryHook Far Cry 3 In-Game](Docs/Screenshots/Far%20cry%20In%20game%20test.png)
+![CryHook Blood Dragon In-Game](Docs/Screenshots/Far%20cry%203%20blood%20dragon%20In%20game%20test.png)
 
 Made by sensin or akasensin on GitHub
 Website: https://bio.site/Sensin.mod
@@ -49,6 +53,7 @@ It automatically detects whether you launch **`farcry3_d3d11.exe` / `fc3_blooddr
 1. Copy `dinput8.dll` into your `Far Cry 3\bin\` (or `Far Cry 3 - Blood Dragon\bin\`) folder.
 2. Launch the game normally (`farcry3_d3d11.exe` recommended).
 3. Press **`Insert`** in-game to open/close the Mod Menu.
+4. **Blood Dragon Black Screen Tip**: If you run `fc3_blooddragon.exe` or `fc3_blooddragon_d3d11.exe` and get a black screen, press **`Alt + Enter`** so the black screen goes away.
 
 ---
 
