@@ -1,0 +1,109 @@
+[color=#ff3333][size=4][b]WARNING: This mod is fan-made and unofficial. It contains no reverse engineering and does not enable any online functions.[/b][/size][/color]
+
+[size=5][b]CryHook — Far Cry 3 & Blood Dragon (DX11 + DX9)[/b][/size]
+[b]Made by sensin or akasensin on GitHub[/b]
+[url=https://bio.site/Sensin.mod]https://bio.site/Sensin.mod[/url] | [url=https://github.com/akaSensin]GitHub[/url] | [url=https://www.nexusmods.com/profile/Itssensin/mods]Nexus Mods[/url]
+
+[line]
+
+[size=4][b]Supported UI Languages[/b][/size]
+[list]
+[*][b]English[/b]: This mod supports [b]English[/b].
+[*][b]العامية المصرية (Egyptian Arabic)[/b]: المود ده بيدعم [b]العامية المصرية[/b].
+[*][b]Español (Spanish)[/b]: Este mod es compatible con [b]Español[/b].
+[*][b]Русский (Russian)[/b]: Этот мод поддерживает [b]Русский[/b] язык.
+[*][b]Português (Portuguese)[/b]: Este mod oferece suporte para [b]Português[/b].
+[*][b]Nederlands (Dutch)[/b]: Deze mod ondersteunt [b]Nederlands[/b].
+[/list]
+[i](Switch languages anytime from the dropdown at the top of the in-game menu.)[/i]
+
+[size=4][b]Overview[/b][/size]
+A complete native C++ ImGui Mod Menu ([i]dinput8.dll[/i] proxy) for [b]Far Cry 3 (PC)[/b] and [b]Far Cry 3: Blood Dragon (PC)[/b].
+It automatically detects whether you run [b]farcry3_d3d11.exe / fc3_blooddragon_d3d11.exe (DirectX 11)[/b] or [b]farcry3.exe / fc3_blooddragon.exe (DirectX 9)[/b] at startup and hooks the active renderer and engine systems cleanly without modifying any original game files. When placed in [i]Far Cry 3 - Blood Dragon\bin\[/i], it automatically switches to a cyber-cyan Blood Dragon layout with streamlined options.
+
+[b]Which EXE should you use?[/b]
+[list]
+[*][b]farcry3_d3d11.exe (Recommended)[/b]: DirectX 11 gives better lighting and multithreaded rendering.
+[*][b]farcry3.exe[/b]: DirectX 9 for older GPUs or legacy setups.
+[*][b]Zero Conflict[/b]: This mod supports [b]both[/b] executables automatically.
+[/list]
+
+[size=4][b]Compatibility & Where to Get the Game[/b][/size]
+[list]
+[*]Works on [b]any PC version of Far Cry 3[/b], and tested with the [b]"Far Cry 3 - Duology"[/b] version.
+[*]Steam: [url=https://store.steampowered.com/app/220240/Far_Cry_3/]https://store.steampowered.com/app/220240/Far_Cry_3/[/url]
+[*]Ubisoft: [url=https://www.ubisoft.com/en-us/game/far-cry/far-cry-3]https://www.ubisoft.com/en-us/game/far-cry/far-cry-3[/url]
+[*]Any standard PC CD copy may also work.
+[/list]
+
+[size=4][b]Requirements & Installation[/b][/size]
+[list=1]
+[*]Download and extract [b]dinput8.dll[/b] into your [i]Far Cry 3\bin\[/i] (or [i]Far Cry 3 - Blood Dragon\bin\[/i]) folder.
+[*]Launch the game normally.
+[*]Press [b]Insert[/b] in-game to open or close the Mod Menu.
+[/list]
+
+[size=4][b]Default Hotkeys[/b][/size]
+[list]
+[*][b]Insert[/b] — Open / Close Mod Menu
+[*][b]F8[/b] — Toggle Photo Mode (Free-Cam)
+[*][b]F9[/b] — Capture HUD-less PNG Screenshot (saved to [i]Far Cry 3\Screenshots\[/i])
+[*][b]F10[/b] — Teleport to Map Marker
+[/list]
+
+[size=4][b]Key Features[/b][/size]
+[list]
+[*][b]Player[/b]: God Mode, Hidden from Enemies & Animals (-zombieai) [i](works to hide you from enemies and animals, but killing them while enabled won't show them drop dead until you disable the option after shooting them)[/i], Freeze Max Money ($999,999) & Add Money [i](capped by your crafted Wallet capacity)[/i], Full Armor, Medkit, Infinite Oxygen, Fire Immunity, Always Slide. [i](Note: High/Super Jump was removed because upward position boosting triggers loading screens and feels awkward in gameplay.)[/i]
+[*][b]Weapons & Mods[/b]: Unlimited Ammo (including Grenades, Molotovs, C4, Mines, Arrows), [b]Unlimited Weapon Reliability[/b] [i](prevents weapons such as rusty enemy pickups from jamming or degrading)[/i], One-Hit Kill Arrows, Unlock All Shop Weapons & 4 Slots, Weapon & Mod Customizer, Best Loadout button, FP Camera Offsets. [i](Note: Give Selected Weapon might not work with all weapons, and if you already have 4 weapons it may not replace them — you may need to visit a store on the map to swap/replace weapons.)[/i]
+[*][b]Camera & FOV[/b]: [b]On-Foot + Vehicles FOV[/b] slider with Reset button. [i](Note: Far Cry 3 uses a single global FOV override for both on-foot and vehicles, so one shared slider controls both. 3rd-person camera was also intentionally removed because Far Cry 3 is not designed for 3rd-person — animations, viewmodels, and clipping look awful in 3rd-person.)[/i]
+[*][b]Photo Mode[/b]: Free-cam + F9 HUD-less PNG capture. [i](Honest Note: Photo Mode is not perfect by any means. We tried 4–5+ times to improve world freeze and controls and it is still rough, so it may be useful in some situations and is there if you want it.)[/i]
+[*][b]Teleport[/b]: Teleport to Custom Map Marker (F10), Custom XYZ Teleport.
+[*][b]Time & Weather[/b]: Time of Day (0-24h) + Lock Time, Storm Toggle & Intensity, Sun Yaw, Reset Weather to Natural.
+[*][b]World & Graphics[/b]: Hide HUD, Hide Tag Icons, Disable DOF/Motion Blur/SSAO, Native FPS Counter Overlay.
+[*][b]Progression, Diagnostics & Update Tab[/b]: Add XP, Add Skill Points, Unlock All Skills/Crafting/Menus/Tattoo, Console & Lua Runner, automatic [i]fc3_mod_menu.log[/i] logging, and a dedicated [b]Update[/b] tab (Nexus Mods, GitHub Page, Sensin Links).
+[*][b]Far Cry 3: Blood Dragon Support[/b]: Drop the same [i]dinput8.dll[/i] into [i]Far Cry 3 - Blood Dragon\bin\[/i] for a dedicated cyber-cyan menu with God Mode, Unlimited Ammo, Money, FP Weapon Camera Offsets, FOV, Photo Mode, and Teleport. [i](Note: Time of Day options are intentionally omitted in Blood Dragon because the entire game is set in one fixed time/aesthetic.)[/i]
+[/list]
+
+[size=4][b]Crashes, Bug Reports & Support[/b][/size]
+[b]Important:[/b] Because this mod hooks deep engine internals, [b]the mod might crash[/b] on certain setups or game versions.
+If it crashes or you hit a bug, report it on [url=https://github.com/akaSensin]GitHub[/url] or [url=https://www.nexusmods.com/profile/Itssensin/mods]Nexus Mods[/url] with:
+[list=1]
+[*]Your [b]fc3_mod_menu.log[/b] file from [i]bin\[/i].
+[*]What [b]version of the game[/b] you have.
+[*][b]Where you got it[/b] (Steam, Ubisoft, CD, etc.), whether it is [b]DRM-free or not[/b], and [b]where exactly[/b] you got it from.
+[/list]
+
+[line]
+
+[size=5][b]النسخة المصرية (Egyptian Arabic)[/b][/size]
+[b]صُنع بواسطة sensin أو akasensin على GitHub[/b]
+[url=https://bio.site/Sensin.mod]https://bio.site/Sensin.mod[/url] | [url=https://github.com/akaSensin]GitHub[/url] | [url=https://www.nexusmods.com/profile/Itssensin/mods]Nexus Mods[/url]
+
+[size=4][b]اللغات المدعومة في واجهة المود[/b][/size]
+المود ده بيدعم: [b]العامية المصرية[/b]، [b]English[/b]، [b]Español[/b]، [b]Русский[/b]، [b]Português[/b]، [b]Nederlands[/b] (تقدر تغير اللغة من القائمة اللي فوق في واجهة المود في أي وقت).
+
+[size=4][b]التثبيت والتشغيل[/b][/size]
+[list=1]
+[*]حط ملف [b]dinput8.dll[/b] جوا فولدر [i]bin\[/i] بتاع اللعبة.
+[*]شغل اللعبة عادي (يفضل [i]farcry3_d3d11.exe[/i]).
+[*]دوس [b]Insert[/b] جوا اللعبة لفتح وقفل المود.
+[/list]
+
+[size=4][b]ملاحظات مهمة[/b][/size]
+[list]
+[*][b]مخفي عن الأعداء والحيوانات (-zombieai)[/b]: شغال وبيخفيك عن الأعداء والحيوانات، لكن لو قتلتهم وهو شغال مش هيبان إنهم ماتوا لحد ما تضربهم وبعدين تقفل الخيار، وقتها هتلاقيهم وقعوا وماتوا.
+[*][b]الفلوس (Add Money)[/b]: الفلوس محكومة بسعة المحفظة بتاعتك في اللعبة، فلو المحفظة مليانة على الآخر مش هتزيد.
+[*][b]إضافة الأسلحة (Give Selected Weapon)[/b]: ممكن ما تشتغلش مع كل الأسلحة، ولو معاك 4 أسلحة بالفعل ممكن ما تبدلهمش — وقتها هتحتاج تروح لأي محل أسلحة على الخريطة عشان تبدل السلاح اللي عايزه.
+[*][b]وضع التصوير (Photo Mode)[/b]: مش مثالي خالص؛ حاولنا أكتر من 4 أو 5 مرات نحسن تجميد اللعبة والتحكم ولسه فيه مشاكل، بس موجود لو حابب تستخدمه في بعض المواقف.
+[*][b]منظور الرؤية (FOV)[/b]: اللعبة بتستخدم قيمة واحدة للـ FOV على رجلك وجوا العربيات، وكاميرا الشخص الثالث اتشالت لأن اللعبة مش مصممة ليها.
+[*][b]القفز العالي (High Jump)[/b]: اتشال لأنه بيعمل شاشة تحميل فجأة وبيبوظ شكل اللعب.
+[*][b]Far Cry 3: Blood Dragon[/b]: نفس ملف [i]dinput8.dll[/i] شغال عليها بواجهة مختلفة ومن غير خيارات الوقت لأن اللعبة كلها في وقت واحد ثابت.
+[/list]
+
+[size=4][b]الأعطال والتبليغ عن المشاكل (Crashes)[/b][/size]
+[b]تنبيه:[/b] المود ممكن يسبب كراش (Crash) في بعض النسخ أو الأجهزة. لو حصل كراش ابعتلنا على [url=https://github.com/akaSensin]GitHub[/url] أو [url=https://www.nexusmods.com/profile/Itssensin/mods]Nexus Mods[/url] ومعاه:
+[list=1]
+[*]ملف [b]fc3_mod_menu.log[/b] من فولدر [i]bin\[/i].
+[*][b]إصدار اللعبة[/b] اللي عندك.
+[*][b]جبت اللعبة منين بالظبط[/b] وهل هي [b]DRM-Free ولا لأ[/b] ومنين تحديداً.
+[/list]
