@@ -21,6 +21,7 @@ Nexus Mods: https://www.nexusmods.com/profile/Itssensin/mods
 - **Русский (Russian)**: Этот мод поддерживает **Русский** язык.
 - **Português (Portuguese)**: Este mod oferece suporte para **Português**.
 - **Nederlands (Dutch)**: Deze mod ondersteunt **Nederlands**.
+- **Deutsch (German)**: Diese Mod unterstützt **Deutsch**.
 
 *(Switch languages anytime from the dropdown at the top of the in-game menu.)*
 
@@ -99,7 +100,7 @@ GitHub: https://github.com/akaSensin
 Nexus Mods: https://www.nexusmods.com/profile/Itssensin/mods
 
 ## اللغات المدعومة في واجهة المود
-- المود ده بيدعم: **العامية المصرية**، **English**، **Español**، **Русский**، **Português**، **Nederlands** (تقدر تغير اللغة من القائمة اللي فوق في واجهة المود في أي وقت).
+- المود ده بيدعم: **العامية المصرية**، **English**، **Español**، **Русский**، **Português**، **Nederlands**، **Deutsch** (تقدر تغير اللغة من القائمة اللي فوق في واجهة المود في أي وقت).
 
 ## نظرة عامة والتثبيت
 ده مود مدمج جوا اللعبة (`dinput8.dll`) لـ **Far Cry 3** و **Far Cry 3: Blood Dragon** (بيدعم DirectX 11 و DirectX 9 تلقائي من غير ما تبدل أي ملفات أصلية).

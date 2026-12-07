@@ -16,6 +16,7 @@
 [*][b]Русский (Russian)[/b]: Этот мод поддерживает [b]Русский[/b] язык.
 [*][b]Português (Portuguese)[/b]: Este mod oferece suporte para [b]Português[/b].
 [*][b]Nederlands (Dutch)[/b]: Deze mod ondersteunt [b]Nederlands[/b].
+[*][b]Deutsch (German)[/b]: Diese Mod unterstützt [b]Deutsch[/b].
 [/list]
 [i](Switch languages anytime from the dropdown at the top of the in-game menu.)[/i]
 
@@ -83,7 +84,7 @@ If it crashes or you hit a bug, report it on [url=https://github.com/akaSensin]G
 [url=https://bio.site/Sensin.mod]https://bio.site/Sensin.mod[/url] | [url=https://github.com/akaSensin]GitHub[/url] | [url=https://www.nexusmods.com/profile/Itssensin/mods]Nexus Mods[/url]
 
 [size=4][b]اللغات المدعومة في واجهة المود[/b][/size]
-المود ده بيدعم: [b]العامية المصرية[/b]، [b]English[/b]، [b]Español[/b]، [b]Русский[/b]، [b]Português[/b]، [b]Nederlands[/b] (تقدر تغير اللغة من القائمة اللي فوق في واجهة المود في أي وقت).
+المود ده بيدعم: [b]العامية المصرية[/b]، [b]English[/b]، [b]Español[/b]، [b]Русский[/b]، [b]Português[/b]، [b]Nederlands[/b]، [b]Deutsch[/b] (تقدر تغير اللغة من القائمة اللي فوق في واجهة المود في أي وقت).
 
 [size=4][b]التثبيت والتشغيل[/b][/size]
 [list=1]

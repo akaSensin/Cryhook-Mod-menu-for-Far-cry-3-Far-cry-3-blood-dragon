@@ -181,97 +181,98 @@ struct TranslationEntry {
     const char* ru;
     const char* pt;
     const char* nl;
+    const char* de;
 };
 
 const std::unordered_map<std::string, TranslationEntry>& GetDict() {
     static const std::unordered_map<std::string, TranslationEntry> d = {
-        {"tab_player_combat", {"Player & Combat", "اللاعب والقتال", "Jugador y Combate", "Игрок и Бой", "Jogador e Combate", "Speler & Gevecht"}},
-        {"tab_camera_photo", {"Camera & Photo", "الكاميرا والتصوير", "Cámara y Foto", "Камера и Фото", "Câmera e Foto", "Camera & Foto"}},
-        {"tab_world_tp", {"World & Teleport", "العالم والانتقال", "Mundo y Teletransporte", "Мир и Телепорт", "Mundo e Teleporte", "Wereld & Teleport"}},
-        {"tab_sys_diag", {"System & Diagnostics", "النظام والسجل", "Sistema y Diagnóstico", "Система и Диагностика", "Sistema e Diagnóstico", "Systeem & Diagnose"}},
-        {"tab_update", {"Update", "التحديثات", "Actualizar", "Обновления", "Atualizar", "Update"}},
-        {"sub_survival", {"Survival & Movement", "البقاء والحركة", "Supervivencia y Movimiento", "Выживание и Движение", "Sobrevivência e Movimento", "Overleven & Beweging"}},
-        {"sub_weapons", {"Weapons & Mods", "الأسلحة والتعديلات", "Armas y Modificaciones", "Оружие и Моды", "Armas e Mods", "Wapens & Mods"}},
-        {"sub_fov", {"Camera & FOV", "الكاميرا والـ FOV", "Cámara y FOV", "Камера и FOV", "Câmera e FOV", "Camera & FOV"}},
-        {"sub_photo", {"Photo Mode", "وضع التصوير", "Modo Foto", "Фоторежим", "Modo Foto", "Fotomodus"}},
-        {"sub_tp", {"Teleport", "الانتقال السريع", "Teletransporte", "Телепорт", "Teleporte", "Teleport"}},
-        {"sub_time_weather", {"Time & Weather", "الوقت والطقس", "Hora y Clima", "Время и Погода", "Hora e Clima", "Tijd & Weer"}},
-        {"sub_world_gfx", {"World & Graphics", "العالم والجرافيك", "Mundo y Gráficos", "Мир и Графика", "Mundo e Gráficos", "Wereld & Grafisch"}},
-        {"sub_prog", {"Progression", "التقدم والمهارات", "Progreso", "Прогресс", "Progressão", "Voortgang"}},
-        {"sub_hotkeys", {"Hotkeys", "الاختصارات", "Atajos", "Клавиши", "Atalhos", "Sneltoetsen"}},
-        {"sub_diag", {"Feature Tracker & Log", "تتبع المميزات والسجل", "Registro y Diagnóstico", "Трекер и Лог", "Rastreador e Log", "Logboek & Diagnose"}},
+        {"tab_player_combat", {"Player & Combat", "اللاعب والقتال", "Jugador y Combate", "Игрок и Бой", "Jogador e Combate", "Speler & Gevecht", "Spieler & Kampf"}},
+        {"tab_camera_photo", {"Camera & Photo", "الكاميرا والتصوير", "Cámara y Foto", "Камера и Фото", "Câmera e Foto", "Camera & Foto", "Kamera & Foto"}},
+        {"tab_world_tp", {"World & Teleport", "العالم والانتقال", "Mundo y Teletransporte", "Мир и Телепорт", "Mundo e Teleporte", "Wereld & Teleport", "Welt & Teleport"}},
+        {"tab_sys_diag", {"System & Diagnostics", "النظام والسجل", "Sistema y Diagnóstico", "Система и Диагностика", "Sistema e Diagnóstico", "Systeem & Diagnose", "System & Diagnose"}},
+        {"tab_update", {"Update", "التحديثات", "Actualizar", "Обновления", "Atualizar", "Update", "Updates"}},
+        {"sub_survival", {"Survival & Movement", "البقاء والحركة", "Supervivencia y Movimiento", "Выживание и Движение", "Sobrevivência e Movimento", "Overleven & Beweging", "Überleben & Bewegung"}},
+        {"sub_weapons", {"Weapons & Mods", "الأسلحة والتعديلات", "Armas y Modificaciones", "Оружие и Моды", "Armas e Mods", "Wapens & Mods", "Waffen & Mods"}},
+        {"sub_fov", {"Camera & FOV", "الكاميرا والـ FOV", "Cámara y FOV", "Камера и FOV", "Câmera e FOV", "Camera & FOV", "Kamera & FOV"}},
+        {"sub_photo", {"Photo Mode", "وضع التصوير", "Modo Foto", "Фоторежим", "Modo Foto", "Fotomodus", "Fotomodus"}},
+        {"sub_tp", {"Teleport", "الانتقال السريع", "Teletransporte", "Телепорт", "Teleporte", "Teleport", "Teleport"}},
+        {"sub_time_weather", {"Time & Weather", "الوقت والطقس", "Hora y Clima", "Время и Погода", "Hora e Clima", "Tijd & Weer", "Zeit & Wetter"}},
+        {"sub_world_gfx", {"World & Graphics", "العالم والجرافيك", "Mundo y Gráficos", "Мир и Графика", "Mundo e Gráficos", "Wereld & Grafisch", "Welt & Grafik"}},
+        {"sub_prog", {"Progression", "التقدم والمهارات", "Progreso", "Прогресс", "Progressão", "Voortgang", "Fortschritt"}},
+        {"sub_hotkeys", {"Hotkeys", "الاختصارات", "Atajos", "Клавиши", "Atalhos", "Sneltoetsen", "Tastenkürzel"}},
+        {"sub_diag", {"Feature Tracker & Log", "تتبع المميزات والسجل", "Registro y Diagnóstico", "Трекер и Лог", "Rastreador e Log", "Logboek & Diagnose", "Feature-Tracker & Log"}},
 
-        {"bd_player_wep", {"Player & Weapons", "اللاعب والأسلحة", "Jugador y Armas", "Игрок и Оружие", "Jogador e Armas", "Speler & Wapens"}},
-        {"bd_fov_photo", {"FOV & Photo Mode", "الـ FOV والتصوير", "FOV y Modo Foto", "FOV и Фоторежим", "FOV e Modo Foto", "FOV & Fotomodus"}},
-        {"bd_sys", {"System", "النظام", "Sistema", "Система", "Sistema", "Systeem"}},
+        {"bd_player_wep", {"Player & Weapons", "اللاعب والأسلحة", "Jugador y Armas", "Игрок и Оружие", "Jogador e Armas", "Speler & Wapens", "Spieler & Waffen"}},
+        {"bd_fov_photo", {"FOV & Photo Mode", "الـ FOV والتصوير", "FOV y Modo Foto", "FOV и Фоторежим", "FOV e Modo Foto", "FOV & Fotomodus", "FOV & Fotomodus"}},
+        {"bd_sys", {"System", "النظام", "Sistema", "Система", "Sistema", "Systeem", "System"}},
 
-        {"hdr_survival_stealth", {"Survival & Stealth", "البقاء والتخفي", "Supervivencia y Sigilo", "Выживание и Стелс", "Sobrevivência e Furtividade", "Overleven & Stealth"}},
-        {"hdr_survival_money", {"Survival & Money", "البقاء والفلوس", "Supervivencia y Dinero", "Выживание и Деньги", "Sobrevivência e Dinheiro", "Overleven & Geld"}},
-        {"hdr_movement", {"Movement", "الحركة", "Movimiento", "Движение", "Movimento", "Beweging"}},
-        {"hdr_ammo", {"Ammo & Ballistics", "الذخيرة والأسلحة", "Munición y Balística", "Патроны и Баллистика", "Munição e Balística", "Munitie & Ballistiek"}},
-        {"hdr_wep_ammo", {"Weapons & Ammo", "الأسلحة والذخيرة", "Armas y Munición", "Оружие и Патроны", "Armas e Munição", "Wapens & Munitie"}},
-        {"hdr_wep_custom", {"Weapon & Mod Customizer", "تخصيص السلاح", "Personalizar Arma", "Выбор Оружия", "Personalizar Arma", "Wapen Aanpassen"}},
-        {"hdr_fp_offset", {"First-Person View / Camera Offsets", "تعديل مكان الكاميرا", "Desplazamiento Cámara 1P", "Смещение Камеры 1-го лица", "Deslocamento Câmera 1P", "1e Persoon Camera-offset"}},
-        {"hdr_fov", {"First-Person FOV (Native Hook)", "منظور الرؤية (FOV)", "FOV Primera Persona", "Угол обзора (FOV)", "FOV Primeira Pessoa", "1e Persoon FOV"}},
-        {"hdr_photo_controls", {"Free-Cam Controls (Active when Menu is Closed)", "التحكم في الكاميرا (لما تقفل القائمة)", "Controles Cámara Libre (Menú cerrado)", "Управление камерой (меню закрыто)", "Controles Câmera Livre (Menu fechado)", "Vrije Camera (Menu gesloten)"}},
-        {"hdr_pos_marker", {"Current Position & Map Marker", "المكان الحالي وعلامة الخريطة", "Posición Actual y Marcador", "Текущая позиция и метка", "Posição Atual e Marcador", "Huidige Positie & Kaartmarkering"}},
-        {"hdr_custom_xyz", {"Custom XYZ Teleport", "انتقال لإحداثيات XYZ", "Teletransporte XYZ", "Телепорт по XYZ", "Teleporte XYZ", "Aangepaste XYZ Teleport"}},
-        {"hdr_tod", {"Time of Day", "وقت اليوم", "Hora del Día", "Время суток", "Hora do Dia", "Tijd van de Dag"}},
-        {"hdr_weather", {"Weather & Atmosphere", "الطقس والجو", "Clima y Atmósfera", "Погода и Атмосфера", "Clima e Atmosfera", "Weer & Atmosfeer"}},
-        {"hdr_render_hud", {"Rendering & HUD", "العرض والواجهة", "Gráficos y HUD", "Графика и HUD", "Gráficos e HUD", "Rendering & HUD"}},
-        {"hdr_prog", {"Progression & Unlocks", "التقدم والفتح", "Progreso y Desbloqueos", "Прогресс и Разблокировка", "Progressão e Desbloqueios", "Voortgang & Ontgrendelen"}},
-        {"hdr_updates", {"Updates & Links", "التحديثات والروابط", "Actualizaciones y Enlaces", "Обновления и Ссылки", "Atualizações e Links", "Updates & Links"}},
+        {"hdr_survival_stealth", {"Survival & Stealth", "البقاء والتخفي", "Supervivencia y Sigilo", "Выживание и Стелс", "Sobrevivência e Furtividade", "Overleven & Stealth", "Überleben & Tarnung"}},
+        {"hdr_survival_money", {"Survival & Money", "البقاء والفلوس", "Supervivencia y Dinero", "Выживание и Деньги", "Sobrevivência e Dinheiro", "Overleven & Geld", "Überleben & Geld"}},
+        {"hdr_movement", {"Movement", "الحركة", "Movimiento", "Движение", "Movimento", "Beweging", "Bewegung"}},
+        {"hdr_ammo", {"Ammo & Ballistics", "الذخيرة والأسلحة", "Munición y Balística", "Патроны и Баллистика", "Munição e Balística", "Munitie & Ballistiek", "Munition & Ballistik"}},
+        {"hdr_wep_ammo", {"Weapons & Ammo", "الأسلحة والذخيرة", "Armas y Munición", "Оружие и Патроны", "Armas e Munição", "Wapens & Munitie", "Waffen & Munition"}},
+        {"hdr_wep_custom", {"Weapon & Mod Customizer", "تخصيص السلاح", "Personalizar Arma", "Выбор Оружия", "Personalizar Arma", "Wapen Aanpassen", "Waffen-Anpassung"}},
+        {"hdr_fp_offset", {"First-Person View / Camera Offsets", "تعديل مكان الكاميرا", "Desplazamiento Cámara 1P", "Смещение Камеры 1-го лица", "Deslocamento Câmera 1P", "1e Persoon Camera-offset", "1.-Person-Kamera-Offset"}},
+        {"hdr_fov", {"First-Person FOV (Native Hook)", "منظور الرؤية (FOV)", "FOV Primera Persona", "Угол обзора (FOV)", "FOV Primeira Pessoa", "1e Persoon FOV", "1.-Person-FOV"}},
+        {"hdr_photo_controls", {"Free-Cam Controls (Active when Menu is Closed)", "التحكم في الكاميرا (لما تقفل القائمة)", "Controles Cámara Libre (Menú cerrado)", "Управление камерой (меню закрыто)", "Controles Câmera Livre (Menu fechado)", "Vrije Camera (Menu gesloten)", "Freie Kamera (Menü geschlossen)"}},
+        {"hdr_pos_marker", {"Current Position & Map Marker", "المكان الحالي وعلامة الخريطة", "Posición Actual y Marcador", "Текущая позиция и метка", "Posição Atual e Marcador", "Huidige Positie & Kaartmarkering", "Aktuelle Position & Kartenmarkierung"}},
+        {"hdr_custom_xyz", {"Custom XYZ Teleport", "انتقال لإحداثيات XYZ", "Teletransporte XYZ", "Телепорт по XYZ", "Teleporte XYZ", "Aangepaste XYZ Teleport", "Benutzerdefinierter XYZ-Teleport"}},
+        {"hdr_tod", {"Time of Day", "وقت اليوم", "Hora del Día", "Время суток", "Hora do Dia", "Tijd van de Dag", "Tageszeit"}},
+        {"hdr_weather", {"Weather & Atmosphere", "الطقس والجو", "Clima y Atmósfera", "Погода и Атмосфера", "Clima e Atmosfera", "Weer & Atmosfeer", "Wetter & Atmosphäre"}},
+        {"hdr_render_hud", {"Rendering & HUD", "العرض والواجهة", "Gráficos y HUD", "Графика и HUD", "Gráficos e HUD", "Rendering & HUD", "Rendering & HUD"}},
+        {"hdr_prog", {"Progression & Unlocks", "التقدم والفتح", "Progreso y Desbloqueos", "Прогресс и Разблокировка", "Progressão e Desbloqueios", "Voortgang & Ontgrendelen", "Fortschritt & Freischaltungen"}},
+        {"hdr_updates", {"Updates & Links", "التحديثات والروابط", "Actualizaciones y Enlaces", "Обновления и Ссылки", "Atualizações e Links", "Updates & Links", "Updates & Links"}},
 
-        {"god_mode", {"God Mode (Invincible)", "قوة خارقة (ما بتموتش)", "Modo Dios (Invencible)", "Режим Бога (Бессмертие)", "Modo Deus (Invencível)", "God Mode (Onsterfelijk)"}},
-        {"hidden_zombie", {"Hidden from Enemies & Animals (-zombieai)", "مخفي عن الأعداء والحيوانات", "Oculto de Enemigos y Animales", "Невидимость для врагов и животных", "Oculto de Inimigos e Animais", "Verborgen voor Vijanden & Dieren"}},
-        {"freeze_money", {"Freeze Max Money ($999,999)", "تثبيت الفلوس على الماكس", "Congelar Dinero Máximo", "Заморозить макс. деньги", "Congelar Dinheiro Máximo", "Max Geld Bevriezen"}},
-        {"add_money", {"Add Money", "أضف فلوس", "Añadir Dinero", "Добавить деньги", "Adicionar Dinheiro", "Geld Toevoegen"}},
-        {"full_armor", {"Full Armor", "درع كامل", "Armadura Completa", "Полная броня", "Armadura Completa", "Volledig Pantser"}},
-        {"medkit", {"Medkit", "علاج", "Botiquín", "Аптечка", "Kit Médico", "Medkit"}},
-        {"wallet_note", {"Note: Money is capped by your crafted Wallet capacity in Far Cry 3.", "ملحوظة: الفلوس آخرها سعة المحفظة بتاعتك في اللعبة.", "Nota: El dinero está limitado por la capacidad de tu cartera.", "Примечание: Деньги ограничены вместимостью вашего кошелька.", "Nota: O dinheiro é limitado pela capacidade da sua carteira.", "Opmerking: Geld is beperkt tot de capaciteit van je portemonnee."}},
-        {"inf_oxygen", {"Infinite Oxygen (Underwater)", "أكسجين لا نهائي تحت المية", "Oxígeno Infinito", "Бесконечный кислород", "Oxigênio Infinito", "Oneindige Zuurstof"}},
-        {"fire_immunity", {"Fire Immunity", "مناعة ضد النار", "Inmunidad al Fuego", "Иммунитет к огню", "Imunidade ao Fogo", "Vuurimmuniteit"}},
-        {"always_slide", {"Always Slide Mode", "وضع التزحلق دايما", "Modo Deslizar Siempre", "Всегда скользить", "Sempre Deslizar", "Altijd Glijden"}},
+        {"god_mode", {"God Mode (Invincible)", "قوة خارقة (ما بتموتش)", "Modo Dios (Invencible)", "Режим Бога (Бессмертие)", "Modo Deus (Invencível)", "God Mode (Onsterfelijk)", "Unverwundbarkeit (God Mode)"}},
+        {"hidden_zombie", {"Hidden from Enemies & Animals (-zombieai)", "مخفي عن الأعداء والحيوانات", "Oculto de Enemigos y Animales", "Невидимость для врагов и животных", "Oculto de Inimigos e Animais", "Verborgen voor Vijanden & Dieren", "Vor Feinden & Tieren versteckt"}},
+        {"freeze_money", {"Freeze Max Money ($999,999)", "تثبيت الفلوس على الماكس", "Congelar Dinero Máximo", "Заморозить макс. деньги", "Congelar Dinheiro Máximo", "Max Geld Bevriezen", "Max. Geld einfrieren"}},
+        {"add_money", {"Add Money", "أضف فلوس", "Añadir Dinero", "Добавить деньги", "Adicionar Dinheiro", "Geld Toevoegen", "Geld hinzufügen"}},
+        {"full_armor", {"Full Armor", "درع كامل", "Armadura Completa", "Полная броня", "Armadura Completa", "Volledig Pantser", "Volle Rüstung"}},
+        {"medkit", {"Medkit", "علاج", "Botiquín", "Аптечка", "Kit Médico", "Medkit", "Medikit"}},
+        {"wallet_note", {"Note: Money is capped by your crafted Wallet capacity in Far Cry 3.", "ملحوظة: الفلوس آخرها سعة المحفظة بتاعتك في اللعبة.", "Nota: El dinero está limitado por la capacidad de tu cartera.", "Примечание: Деньги ограничены вместимостью вашего кошелька.", "Nota: O dinheiro é limitado pela capacidade da sua carteira.", "Opmerking: Geld is beperkt tot de capaciteit van je portemonnee.", "Hinweis: Geld ist durch die Kapazität deiner Geldbörse begrenzt."}},
+        {"inf_oxygen", {"Infinite Oxygen (Underwater)", "أكسجين لا نهائي تحت المية", "Oxígeno Infinito", "Бесконечный кислород", "Oxigênio Infinito", "Oneindige Zuurstof", "Unendlich Sauerstoff"}},
+        {"fire_immunity", {"Fire Immunity", "مناعة ضد النار", "Inmunidad al Fuego", "Иммунитет к огню", "Imunidade ao Fogo", "Vuurimmuniteit", "Feuerimmunität"}},
+        {"always_slide", {"Always Slide Mode", "وضع التزحلق دايما", "Modo Deslizar Siempre", "Всегда скользить", "Sempre Deslizar", "Altijd Glijden", "Immer Rutschen"}},
 
-        {"inf_ammo", {"Unlimited Ammo (Guns, Grenades, Molotovs, C4, Arrows)", "ذخيرة لا نهائية (كل الأسلحة والقنابل)", "Munición Infinita", "Бесконечные патроны и гранаты", "Munição Infinita", "Oneindige Munitie"}},
-        {"inf_rel", {"Unlimited Weapon Reliability (No Jamming / Degradation)", "الأسلحة ما تبوظش ولا تعلق", "Fiabilidad Infinita (Sin atascos)", "Оружие не ломается и не клинит", "Confiabilidade Infinita (Sem travar)", "Onbeperkte Betrouwbaarheid"}},
-        {"ohk_arrows", {"One-Hit Kill Arrows", "الأسهم تقتل من ضربة واحدة", "Flechas Letales (1 golpe)", "Смертельные стрелы (1 выстрел)", "Flechas Letais (1 acerto)", "Dodelijk Pijl-en-Boog (1 hit)"}},
-        {"refill_ammo", {"Refill Ammo & Gadgets", "املأ الذخيرة والأدوات", "Rellenar Munición", "Пополнить патроны", "Recarregar Munição", "Munitie Bijvullen"}},
-        {"unlock_shop", {"Unlock Shop Weapons & 4 Slots", "افتح أسلحة المحل والـ 4 خانات", "Desbloquear Tienda y 4 Ranuras", "Открыть магазин и 4 слота", "Desbloquear Loja e 4 Slots", "Ontgrendel Winkel & 4 Slots"}},
-        {"best_loadout", {"Equip Best Loadout", "جهز أفضل أسلحة", "Equipar Mejor Equipo", "Лучшее снаряжение", "Equipar Melhor Loadout", "Beste Uitrusting"}},
-        {"replace_wep", {"Replace Currently Held Weapon", "بدل السلاح اللي في إيدي", "Reemplazar Arma Actual", "Заменить текущее оружие", "Substituir Arma Atual", "Huidig Wapen Vervangen"}},
-        {"give_wep", {"Give Selected Weapon", "هات السلاح المختار", "Dar Arma Seleccionada", "Выдать выбранное оружие", "Dar Arma Selecionada", "Geef Geselecteerd Wapen"}},
-        {"reset_fp_off", {"Reset FP Camera Offset", "رجع الكاميرا للأصل", "Restablecer Desplazamiento", "Сбросить смещение", "Resetar Deslocamento", "Reset Camera-offset"}},
+        {"inf_ammo", {"Unlimited Ammo (Guns, Grenades, Molotovs, C4, Arrows)", "ذخيرة لا نهائية (كل الأسلحة والقنابل)", "Munición Infinita", "Бесконечные патроны и гранаты", "Munição Infinita", "Oneindige Munitie", "Unendlich Munition"}},
+        {"inf_rel", {"Unlimited Weapon Reliability (No Jamming / Degradation)", "الأسلحة ما تبوظش ولا تعلق", "Fiabilidad Infinita (Sin atascos)", "Оружие не ломается и не клинит", "Confiabilidade Infinita (Sem travar)", "Onbeperkte Betrouwbaarheid", "Keine Ladehemmung / Abnutzung"}},
+        {"ohk_arrows", {"One-Hit Kill Arrows", "الأسهم تقتل من ضربة واحدة", "Flechas Letales (1 golpe)", "Смертельные стрелы (1 выстрел)", "Flechas Letais (1 acerto)", "Dodelijk Pijl-en-Boog (1 hit)", "Tödliche Pfeile (1 Treffer)"}},
+        {"refill_ammo", {"Refill Ammo & Gadgets", "املأ الذخيرة والأدوات", "Rellenar Munición", "Пополнить патроны", "Recarregar Munição", "Munitie Bijvullen", "Munition auffüllen"}},
+        {"unlock_shop", {"Unlock Shop Weapons & 4 Slots", "افتح أسلحة المحل والـ 4 خانات", "Desbloquear Tienda y 4 Ranuras", "Открыть магазин и 4 слота", "Desbloquear Loja e 4 Slots", "Ontgrendel Winkel & 4 Slots", "Shop-Waffen & 4 Slots freischalten"}},
+        {"best_loadout", {"Equip Best Loadout", "جهز أفضل أسلحة", "Equipar Mejor Equipo", "Лучшее снаряжение", "Equipar Melhor Loadout", "Beste Uitrusting", "Beste Ausrüstung"}},
+        {"replace_wep", {"Replace Currently Held Weapon", "بدل السلاح اللي في إيدي", "Reemplazar Arma Actual", "Заменить текущее оружие", "Substituir Arma Atual", "Huidig Wapen Vervangen", "Aktuelle Waffe ersetzen"}},
+        {"give_wep", {"Give Selected Weapon", "هات السلاح المختار", "Dar Arma Seleccionada", "Выдать выбранное оружие", "Dar Arma Selecionada", "Geef Geselecteerd Wapen", "Ausgewählte Waffe geben"}},
+        {"reset_fp_off", {"Reset FP Camera Offset", "رجع الكاميرا للأصل", "Restablecer Desplazamiento", "Сбросить смещение", "Resetar Deslocamento", "Reset Camera-offset", "Kamera-Offset zurücksetzen"}},
 
-        {"enable_fov", {"Enable Custom FOV Override", "تفعيل تعديل الـ FOV", "Activar FOV Personalizado", "Включить свой FOV", "Ativar FOV Personalizado", "Aangepaste FOV Inschakelen"}},
-        {"fov_slider", {"On-Foot + Vehicles FOV", "الـ FOV (على رجلك + العربيات)", "FOV A Pie y Vehículos", "FOV (Пешком + Транспорт)", "FOV A Pé e Veículos", "FOV (Te Voet + Voertuigen)"}},
-        {"reset", {"Reset", "إعادة ضبط", "Reiniciar", "Сброс", "Resetar", "Reset"}},
+        {"enable_fov", {"Enable Custom FOV Override", "تفعيل تعديل الـ FOV", "Activar FOV Personalizado", "Включить свой FOV", "Ativar FOV Personalizado", "Aangepaste FOV Inschakelen", "Eigenes FOV aktivieren"}},
+        {"fov_slider", {"On-Foot + Vehicles FOV", "الـ FOV (على رجلك + العربيات)", "FOV A Pie y Vehículos", "FOV (Пешком + Транспорт)", "FOV A Pé e Veículos", "FOV (Te Voet + Voertuigen)", "FOV (Zu Fuß + Fahrzeuge)"}},
+        {"reset", {"Reset", "إعادة ضبط", "Reiniciar", "Сброс", "Resetar", "Reset", "Zurücksetzen"}},
 
-        {"enable_photo", {"Enable Photo Mode", "تفعيل وضع التصوير", "Activar Modo Foto", "Включить Фоторежим", "Ativar Modo Foto", "Fotomodus Inschakelen"}},
-        {"photo_speed", {"Photo Camera Speed", "سرعة كاميرا التصوير", "Velocidad Cámara Foto", "Скорость камеры", "Velocidade da Câmera", "Fotomodus Snelheid"}},
-        {"photo_fov", {"Photo Camera FOV", "زاوية التصوير (FOV)", "FOV Cámara Foto", "FOV Фотокамеры", "FOV da Câmera Foto", "Fotomodus FOV"}},
-        {"capture_png", {"Capture HUD-less PNG Now", "صور صورة PNG بدون واجهة", "Capturar PNG sin HUD", "Снять PNG без HUD", "Capturar PNG sem HUD", "Maak PNG zonder HUD"}},
+        {"enable_photo", {"Enable Photo Mode", "تفعيل وضع التصوير", "Activar Modo Foto", "Включить Фоторежим", "Ativar Modo Foto", "Fotomodus Inschakelen", "Fotomodus aktivieren"}},
+        {"photo_speed", {"Photo Camera Speed", "سرعة كاميرا التصوير", "Velocidad Cámara Foto", "Скорость камеры", "Velocidade da Câmera", "Fotomodus Snelheid", "Fotokamera-Geschwindigkeit"}},
+        {"photo_fov", {"Photo Camera FOV", "زاوية التصوير (FOV)", "FOV Cámara Foto", "FOV Фотокамеры", "FOV da Câmera Foto", "Fotomodus FOV", "Fotokamera-FOV"}},
+        {"capture_png", {"Capture HUD-less PNG Now", "صور صورة PNG بدون واجهة", "Capturar PNG sin HUD", "Снять PNG без HUD", "Capturar PNG sem HUD", "Maak PNG zonder HUD", "PNG ohne HUD aufnehmen"}},
 
-        {"tp_marker", {"Teleport to Map Marker", "انتقل لعلامة الخريطة", "Teletransportar al Marcador", "Телепорт к метке", "Teleportar ao Marcador", "Teleport naar Markering"}},
-        {"tp_xyz", {"Teleport to Custom XYZ", "انتقل لإحداثيات XYZ", "Teletransportar a XYZ", "Телепорт по XYZ", "Teleportar para XYZ", "Teleport naar XYZ"}},
-        {"copy_pos", {"Copy Live Pos to XYZ", "انسخ مكاني الحالي", "Copiar Posición Actual", "Копировать позицию", "Copiar Posição Atual", "Kopieer Huidige Positie"}},
+        {"tp_marker", {"Teleport to Map Marker", "انتقل لعلامة الخريطة", "Teletransportar al Marcador", "Телепорт к метке", "Teleportar ao Marcador", "Teleport naar Markering", "Zur Kartenmarkierung teleportieren"}},
+        {"tp_xyz", {"Teleport to Custom XYZ", "انتقل لإحداثيات XYZ", "Teletransportar a XYZ", "Телепорт по XYZ", "Teleportar para XYZ", "Teleport naar XYZ", "Zu XYZ teleportieren"}},
+        {"copy_pos", {"Copy Live Pos to XYZ", "انسخ مكاني الحالي", "Copiar Posición Actual", "Копировать позицию", "Copiar Posição Atual", "Kopieer Huidige Positie", "Aktuelle Position kopieren"}},
 
-        {"lock_time", {"Lock Time", "تثبيت الوقت", "Bloquear Hora", "Заморозить время", "Travar Hora", "Tijd Vergrendelen"}},
-        {"storm_active", {"Storm Active", "تشغيل العاصفة", "Tormenta Activa", "Шторм", "Tempestade Ativa", "Storm Actief"}},
-        {"reset_weather", {"Reset Weather to Natural", "رجع الطقس طبيعي", "Restablecer Clima", "Сбросить погоду", "Resetar Clima", "Reset Weer"}},
+        {"lock_time", {"Lock Time", "تثبيت الوقت", "Bloquear Hora", "Заморозить время", "Travar Hora", "Tijd Vergrendelen", "Zeit sperren"}},
+        {"storm_active", {"Storm Active", "تشغيل العاصفة", "Tormenta Activa", "Шторм", "Tempestade Ativa", "Storm Actief", "Sturm aktiv"}},
+        {"reset_weather", {"Reset Weather to Natural", "رجع الطقس طبيعي", "Restablecer Clima", "Сбросить погоду", "Resetar Clima", "Reset Weer", "Wetter zurücksetzen"}},
 
-        {"hide_hud", {"Hide Game HUD", "إخفاء واجهة اللعبة", "Ocultar HUD", "Скрыть HUD", "Ocultar HUD", "HUD Verbergen"}},
-        {"hide_tags", {"Hide Tag Icons", "إخفاء علامات الأعداء", "Ocultar Iconos", "Скрыть иконки меток", "Ocultar Ícones", "Markeringen Verbergen"}},
-        {"dis_dof", {"Disable Depth of Field", "إلغاء عزل الخلفية (DOF)", "Desactivar Profundidad de Campo", "Отключить глубину резкости", "Desativar Profundidade de Campo", "Scherptediepte Uitschakelen"}},
-        {"dis_mblur", {"Disable Motion Blur", "إلغاء تشويش الحركة", "Desactivar Desenfoque", "Отключить размытие", "Desativar Motion Blur", "Bewegingsonscherpte Uitschakelen"}},
-        {"dis_ssao", {"Disable SSAO", "إلغاء الـ SSAO", "Desactivar SSAO", "Отключить SSAO", "Desativar SSAO", "SSAO Uitschakelen"}},
-        {"show_fps", {"Show FPS Counter (Overlay)", "عرض عداد الـ FPS", "Mostrar FPS", "Показать счётчик FPS", "Mostrar FPS", "Toon FPS Teller"}},
+        {"hide_hud", {"Hide Game HUD", "إخفاء واجهة اللعبة", "Ocultar HUD", "Скрыть HUD", "Ocultar HUD", "HUD Verbergen", "HUD ausblenden"}},
+        {"hide_tags", {"Hide Tag Icons", "إخفاء علامات الأعداء", "Ocultar Iconos", "Скрыть иконки меток", "Ocultar Ícones", "Markeringen Verbergen", "Markierungen ausblenden"}},
+        {"dis_dof", {"Disable Depth of Field", "إلغاء عزل الخلفية (DOF)", "Desactivar Profundidad de Campo", "Отключить глубину резкости", "Desativar Profundidade de Campo", "Scherptediepte Uitschakelen", "Tiefenschärfe deaktivieren"}},
+        {"dis_mblur", {"Disable Motion Blur", "إلغاء تشويش الحركة", "Desactivar Desenfoque", "Отключить размытие", "Desativar Motion Blur", "Bewegingsonscherpte Uitschakelen", "Bewegungsunschärfe deaktivieren"}},
+        {"dis_ssao", {"Disable SSAO", "إلغاء الـ SSAO", "Desactivar SSAO", "Отключить SSAO", "Desativar SSAO", "SSAO Uitschakelen", "SSAO deaktivieren"}},
+        {"show_fps", {"Show FPS Counter (Overlay)", "عرض عداد الـ FPS", "Mostrar FPS", "Показать счётчик FPS", "Mostrar FPS", "Toon FPS Teller", "FPS-Zähler anzeigen"}},
 
-        {"unlock_all_skills", {"Unlock All Skills, Crafting & Menus", "افتح كل المهارات والصناعة", "Desbloquear Habilidades y Crafteo", "Открыть все навыки и крафт", "Desbloquear Habilidades e Craft", "Ontgrendel Alle Vaardigheden"}},
-        {"unlock_tattoo", {"Unlock Whole Tattoo", "افتح الوشم بالكامل", "Desbloquear Tatuaje Completo", "Открыть всю татуировку", "Desbloquear Tatuagem Completa", "Ontgrendel Volledige Tattoo"}},
-        {"quick_save", {"Quick Save Open World", "حفظ سريع للعالم", "Guardado Rápido", "Быстрое сохранение", "Salvamento Rápido", "Snel Opslaan"}},
+        {"unlock_all_skills", {"Unlock All Skills, Crafting & Menus", "افتح كل المهارات والصناعة", "Desbloquear Habilidades y Crafteo", "Открыть все навыки и крафт", "Desbloquear Habilidades e Craft", "Ontgrendel Alle Vaardigheden", "Alle Fähigkeiten & Crafting freischalten"}},
+        {"unlock_tattoo", {"Unlock Whole Tattoo", "افتح الوشم بالكامل", "Desbloquear Tatuaje Completo", "Открыть всю татуировку", "Desbloquear Tatuagem Completa", "Ontgrendel Volledige Tattoo", "Gesamtes Tatau freischalten"}},
+        {"quick_save", {"Quick Save Open World", "حفظ سريع للعالم", "Guardado Rápido", "Быстрое сохранение", "Salvamento Rápido", "Snel Opslaan", "Schnellspeichern"}},
 
-        {"language_lbl", {"Language", "اللغة", "Idioma", "Язык", "Idioma", "Taal"}},
+        {"language_lbl", {"Language", "اللغة", "Idioma", "Язык", "Idioma", "Taal", "Sprache"}},
     };
     return d;
 }
@@ -286,6 +287,7 @@ Lang ParseLangCode(const std::string& code) {
     if (code == "ru") return Lang::RU;
     if (code == "pt") return Lang::PT;
     if (code == "nl") return Lang::NL;
+    if (code == "de") return Lang::DE;
     return Lang::EN;
 }
 
@@ -296,6 +298,7 @@ const char* GetLangCode(Lang lang) {
         case Lang::RU: return "ru";
         case Lang::PT: return "pt";
         case Lang::NL: return "nl";
+        case Lang::DE: return "de";
         default: return "en";
     }
 }
@@ -307,6 +310,7 @@ const char* GetLangDisplayName(Lang lang) {
         case Lang::RU: return "Russian";
         case Lang::PT: return "Portugues";
         case Lang::NL: return "Nederlands";
+        case Lang::DE: return "Deutsch";
         default: return "English";
     }
 }
@@ -337,6 +341,7 @@ const char* T(const char* key) {
         case Lang::RU: return it->second.ru;
         case Lang::PT: return it->second.pt;
         case Lang::NL: return it->second.nl;
+        case Lang::DE: return it->second.de;
         default: return it->second.en;
     }
 }

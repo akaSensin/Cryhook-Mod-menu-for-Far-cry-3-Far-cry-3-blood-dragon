@@ -1,5 +1,5 @@
 ================================================================================
-CryHook — Installation Instructions (6 Languages)
+CryHook — Installation Instructions (7 Languages)
 Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 ================================================================================
 
@@ -44,3 +44,10 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - Blood Dragon: Kopieer HETZELFDE "dinput8.dll" naar "Far Cry 3 - Blood Dragon\bin\" (naast fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - Druk in-game op INSERT om het modmenu te openen/sluiten.
 - Zwart scherm in Blood Dragon: Als je fc3_blooddragon.exe of fc3_blooddragon_d3d11.exe start en een zwart scherm ziet, druk dan op ALT + ENTER om het op te lossen.
+
+[DEUTSCH / GERMAN]
+- Eine einzige Datei (dinput8.dll) funktioniert für BEIDE Spiele: Far Cry 3 und Far Cry 3: Blood Dragon.
+- Far Cry 3: Kopiere "dinput8.dll" in den Ordner "Far Cry 3\bin\" (neben farcry3.exe / farcry3_d3d11.exe).
+- Blood Dragon: Kopiere DIESELBE "dinput8.dll" in den Ordner "Far Cry 3 - Blood Dragon\bin\" (neben fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
+- Drücke im Spiel EINFG (INSERT), um das Mod-Menü zu öffnen/schließen.
+- Schwarzer Bildschirm in Blood Dragon: Wenn beim Start von fc3_blooddragon.exe oder fc3_blooddragon_d3d11.exe ein schwarzer Bildschirm erscheint, drücke ALT + ENTER, um ihn zu beheben.

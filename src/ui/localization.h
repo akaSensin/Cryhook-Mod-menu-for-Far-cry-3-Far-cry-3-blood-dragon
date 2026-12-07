@@ -9,6 +9,7 @@ enum class Lang {
     RU, // Russian
     PT, // Portuguese
     NL, // Dutch
+    DE, // German
     COUNT
 };
 
