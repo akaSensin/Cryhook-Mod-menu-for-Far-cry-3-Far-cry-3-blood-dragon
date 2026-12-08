@@ -55,6 +55,7 @@ It automatically detects whether you launch **`farcry3_d3d11.exe` / `fc3_blooddr
 2. Launch the game normally (`farcry3_d3d11.exe` recommended).
 3. Press **`Insert`** in-game to open/close the Mod Menu.
 4. **Blood Dragon Black Screen Tip**: If you run `fc3_blooddragon.exe` or `fc3_blooddragon_d3d11.exe` and get a black screen, press **`Alt + Enter`** so the black screen goes away.
+5. **Blood Dragon Launch Error Tip**: If you get an error opening `fc3_blooddragon.exe`, try `fc3_blooddragon_d3d11.exe` (or vice versa) — especially on cracked, non-Steam/non-Ubisoft, or DRM-free versions.
 
 ---
 
@@ -69,7 +70,7 @@ It automatically detects whether you launch **`farcry3_d3d11.exe` / `fc3_blooddr
 
 ## Features
 
-- **Player**: God Mode, Hidden from Enemies & Animals (`-zombieai`) *(works to hide you from enemies and animals, but killing them while it is enabled won't show them drop dead until you disable the option after shooting them)*, Freeze Max Money (`$999,999`) & `Add Money` *(capped by your crafted Wallet capacity)*, Full Armor, `Medkit`, Infinite Oxygen, Fire Immunity, Always Slide. *(Note: High/Super Jump was removed because upward position boosting triggers loading screens and feels awkward in gameplay.)*
+- **Player**: God Mode, Hidden from Enemies & Animals (`-zombieai`) *(works to hide you from enemies and animals, but killing them while it is enabled won't show them drop dead until you disable the option after shooting them)*, Freeze Max Money (`$999,999`) & `Add Money` *(capped by your crafted Wallet capacity)*, Full Armor, `Medkit`, `+5,000 XP`, Infinite Oxygen, Fire Immunity, Always Slide. *(Note: High/Super Jump was removed because upward position boosting triggers loading screens and feels awkward in gameplay.)*
 - **Weapons & Mods**: Unlimited Ammo (guns, grenades, molotovs, C4, mines, arrows), **Unlimited Weapon Reliability** *(prevents weapons such as rusty enemy pickups from jamming or degrading)*, One-Hit Kill Arrows, Unlock All Shop Weapons & 4 Slots, Weapon & Mod Customizer, Best 4-Slot Loadout preset, FP Camera Offsets.
   - *Important Weapon Note*: **Give Selected Weapon** might not work with every weapon, and if you already have 4 weapons equipped it may not replace them — in that case, visit a store on the map to swap/replace the weapons you want.
 - **Camera & FOV**: **On-Foot + Vehicles FOV** slider with Reset button. *(Note: Far Cry 3 uses a single global FOV override for both on-foot and vehicles, so one shared slider controls both. 3rd-person camera was also intentionally removed because Far Cry 3 is not designed for 3rd-person — player animations, viewmodels, and camera clipping look awful in 3rd-person.)*
@@ -115,7 +116,7 @@ Nexus Mods: https://www.nexusmods.com/profile/Itssensin/mods
 - **وضع التصوير (`Photo Mode`)**: وضع التصوير مش مثالي خالص؛ حاولنا أكتر من 4 أو 5 مرات نحسن تجميد اللعبة والتحكم ولسه فيه مشاكل ومش أحسن حاجة، بس موجود لو حابب تجربه في بعض اللقطات.
 - **منظور الرؤية (`On-Foot + Vehicles FOV`)**: اللعبة بتستخدم قيمة واحدة للـ FOV على رجلك وجوا العربيات، وكاميرا الشخص الثالث اتشالت لأن اللعبة مش مصممة ليها وبتطلع وحشة جداً.
 - **القفز العالي (`High Jump`)**: اتشال لأنه كان بيعمل شاشة تحميل فجأة وشكلها مش حلو في اللعب.
-- **Far Cry 3: Blood Dragon**: لو حطيت نفس ملف `dinput8.dll` في فولدر `bin\` بتاع Blood Dragon هيظهرلك قايمة بلون مختلف وإعدادات أبسط (ومن غير تغيير الوقت لأن اللعبة كلها في وقت واحد ثابت).
+- **Far Cry 3: Blood Dragon**: لو حطيت نفس ملف `dinput8.dll` في فولدر `bin\` بتاع Blood Dragon هيظهرلك قايمة بلون مختلف وإعدادات أبسط (ومن غير تغيير الوقت لأن اللعبة كلها في وقت واحد ثابت). ولو طلعلك خطأ عند فتح `fc3_blooddragon.exe` جرب `fc3_blooddragon_d3d11.exe` أو العكس (خصوصاً لو النسخة مكركة أو مش من Steam / Ubisoft أو بدون DRM).
 
 ## الأعطال والتبليغ عن المشاكل (Crashes)
 المود بيتعامل مع ملفات اللعبة الداخلية، فـ **ممكن المود يسبب كراش (Crash)** في بعض النسخ أو الأجهزة.

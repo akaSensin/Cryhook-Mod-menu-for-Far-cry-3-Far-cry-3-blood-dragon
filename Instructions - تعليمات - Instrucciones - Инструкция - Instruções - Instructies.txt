@@ -9,6 +9,7 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - Blood Dragon: Copy the SAME "dinput8.dll" into "Far Cry 3 - Blood Dragon\bin\" (next to fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - Press INSERT in-game to open/close the mod menu.
 - Blood Dragon Black Screen Fix: If you launch fc3_blooddragon.exe or fc3_blooddragon_d3d11.exe and see a black screen, press ALT + ENTER so the black screen goes away.
+- Blood Dragon Launch Error: If you get an error opening fc3_blooddragon.exe, try fc3_blooddragon_d3d11.exe (or vice versa), especially on cracked, non-Steam/non-Ubisoft, or DRM-free versions.
 
 [العامية المصرية / EGYPTIAN ARABIC]
 - ملف واحد بس (dinput8.dll) بيشتغل على لعبتين: Far Cry 3 و Far Cry 3: Blood Dragon.
@@ -16,6 +17,7 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - لـ Blood Dragon: انسخ نفس ملف "dinput8.dll" وحطه جوا فولدر "Far Cry 3 - Blood Dragon\bin\" (جنب fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - دوس INSERT جوا اللعبة عشان تفتح وتقفل قائمة المود.
 - حل الشاشة السودا في Blood Dragon: لو شغلت اللعبة بـ fc3_blooddragon.exe أو fc3_blooddragon_d3d11.exe وظهرتلك شاشة سودا، دوس ALT + ENTER والشاشة السودا هتروح.
+- لو ظهرلك خطأ في تشغيل Blood Dragon: لو حصل خطأ لما تفتح fc3_blooddragon.exe جرب fc3_blooddragon_d3d11.exe أو العكس، خصوصاً لو النسخة مكركة أو مش من Steam/Ubisoft أو بدون DRM.
 
 [ESPAÑOL / SPANISH]
 - Un solo archivo (dinput8.dll) funciona para AMBOS juegos: Far Cry 3 y Far Cry 3: Blood Dragon.
@@ -23,6 +25,7 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - Blood Dragon: Copia el MISMO "dinput8.dll" en "Far Cry 3 - Blood Dragon\bin\" (junto a fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - Pulsa INSERT en el juego para abrir/cerrar el menú.
 - Pantalla negra en Blood Dragon: Si inicias fc3_blooddragon.exe o fc3_blooddragon_d3d11.exe y ves una pantalla negra, pulsa ALT + ENTER para solucionarlo.
+- Error al abrir Blood Dragon: Si da error al abrir fc3_blooddragon.exe, prueba fc3_blooddragon_d3d11.exe (o viceversa), especialmente en versiones crackeadas, fuera de Steam/Ubisoft o sin DRM.
 
 [РУССКИЙ / RUSSIAN]
 - Один файл (dinput8.dll) подходит для ОБЕИХ игр: Far Cry 3 и Far Cry 3: Blood Dragon.
@@ -30,6 +33,7 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - Blood Dragon: Скопируйте ТОТ ЖЕ "dinput8.dll" в папку "Far Cry 3 - Blood Dragon\bin\" (рядом с fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - Нажмите INSERT в игре, чтобы открыть/закрыть меню мода.
 - Чёрный экран в Blood Dragon: Если при запуске fc3_blooddragon.exe или fc3_blooddragon_d3d11.exe появляется чёрный экран, нажмите ALT + ENTER.
+- Ошибка запуска Blood Dragon: Если fc3_blooddragon.exe выдаёт ошибку, попробуйте fc3_blooddragon_d3d11.exe (или наоборот) — особенно на пиратских/DRM-free версиях или версиях не из Steam/Ubisoft.
 
 [PORTUGUÊS / PORTUGUESE]
 - Um único arquivo (dinput8.dll) funciona para AMBOS os jogos: Far Cry 3 e Far Cry 3: Blood Dragon.
@@ -37,6 +41,7 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - Blood Dragon: Copie o MESMO "dinput8.dll" para "Far Cry 3 - Blood Dragon\bin\" (ao lado de fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - Pressione INSERT no jogo para abrir/fechar o menu.
 - Tela preta no Blood Dragon: Se abrir fc3_blooddragon.exe ou fc3_blooddragon_d3d11.exe e aparecer uma tela preta, pressione ALT + ENTER para resolver.
+- Erro ao abrir Blood Dragon: Se der erro ao abrir fc3_blooddragon.exe, tente fc3_blooddragon_d3d11.exe (ou vice-versa), especialmente em versões crackeadas, fora da Steam/Ubisoft ou sem DRM.
 
 [NEDERLANDS / DUTCH]
 - Eén enkel bestand (dinput8.dll) werkt voor BEIDE games: Far Cry 3 en Far Cry 3: Blood Dragon.
@@ -44,6 +49,7 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - Blood Dragon: Kopieer HETZELFDE "dinput8.dll" naar "Far Cry 3 - Blood Dragon\bin\" (naast fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - Druk in-game op INSERT om het modmenu te openen/sluiten.
 - Zwart scherm in Blood Dragon: Als je fc3_blooddragon.exe of fc3_blooddragon_d3d11.exe start en een zwart scherm ziet, druk dan op ALT + ENTER om het op te lossen.
+- Fout bij openen van Blood Dragon: Krijg je een foutmelding bij fc3_blooddragon.exe, probeer dan fc3_blooddragon_d3d11.exe (of andersom), vooral bij gecrackte, niet-Steam/Ubisoft of DRM-vrije versies.
 
 [DEUTSCH / GERMAN]
 - Eine einzige Datei (dinput8.dll) funktioniert für BEIDE Spiele: Far Cry 3 und Far Cry 3: Blood Dragon.
@@ -51,3 +57,4 @@ Made by sensin or akasensin on GitHub | https://bio.site/Sensin.mod
 - Blood Dragon: Kopiere DIESELBE "dinput8.dll" in den Ordner "Far Cry 3 - Blood Dragon\bin\" (neben fc3_blooddragon.exe / fc3_blooddragon_d3d11.exe).
 - Drücke im Spiel EINFG (INSERT), um das Mod-Menü zu öffnen/schließen.
 - Schwarzer Bildschirm in Blood Dragon: Wenn beim Start von fc3_blooddragon.exe oder fc3_blooddragon_d3d11.exe ein schwarzer Bildschirm erscheint, drücke ALT + ENTER, um ihn zu beheben.
+- Startfehler in Blood Dragon: Wenn fc3_blooddragon.exe einen Fehler meldet, probiere fc3_blooddragon_d3d11.exe (oder umgekehrt) — besonders bei gecrackten, nicht-Steam/Ubisoft- oder DRM-freien Versionen.

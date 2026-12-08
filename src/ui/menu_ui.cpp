@@ -57,6 +57,8 @@ void DrawPlayerSurvivalSubTab(ModState& st, ModConfig& cfg) {
     if (ImGui::Button(Loc::T("full_armor"))) FC3Engine::GiveArmor(100.0f);
     ImGui::SameLine();
     if (ImGui::Button(Loc::T("medkit"))) FC3Engine::GiveMedkits(5);
+    ImGui::SameLine();
+    if (ImGui::Button(Loc::T("add_xp"))) FC3Engine::AddXP(5000);
     ImGui::TextDisabled("%s", Loc::T("wallet_note"));
 
     SectionHeader(Loc::T("hdr_movement"));
@@ -329,7 +331,7 @@ void DrawUpdateTab() {
 
 void DrawProgressionSubTab() {
     SectionHeader(Loc::T("hdr_prog"));
-    if (ImGui::Button("+5,000 XP")) FC3Engine::AddXP(5000);
+    if (ImGui::Button(Loc::T("add_xp"))) FC3Engine::AddXP(5000);
     ImGui::SameLine();
     if (ImGui::Button("+10 Skill Points")) FC3Engine::AddSkillPoints(10);
     ImGui::SameLine();
@@ -423,6 +425,8 @@ void DrawBloodDragonPlayerWeaponsTab(ModState& st) {
     if (ImGui::Button(Loc::T("full_armor"))) FC3Engine::GiveArmor(100.0f);
     ImGui::SameLine();
     if (ImGui::Button(Loc::T("medkit"))) FC3Engine::GiveMedkits(5);
+    ImGui::SameLine();
+    if (ImGui::Button(Loc::T("add_xp"))) FC3Engine::AddXP(5000);
     ImGui::SameLine();
     if (ImGui::Button(Loc::T("add_xp"))) FC3Engine::AddXP(5000);
 
