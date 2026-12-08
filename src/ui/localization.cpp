@@ -254,7 +254,9 @@ const std::unordered_map<std::string, TranslationEntry>& GetDict() {
         {"capture_png", {"Capture HUD-less PNG Now", "صور صورة PNG بدون واجهة", "Capturar PNG sin HUD", "Снять PNG без HUD", "Capturar PNG sem HUD", "Maak PNG zonder HUD", "PNG ohne HUD aufnehmen"}},
 
         {"tp_marker", {"Teleport to Map Marker", "انتقل لعلامة الخريطة", "Teletransportar al Marcador", "Телепорт к метке", "Teleportar ao Marcador", "Teleport naar Markering", "Zur Kartenmarkierung teleportieren"}},
+        {"tp_back", {"Teleport: Back", "رجوع للمكان السابق", "Teletransporte: Atrás", "Телепорт: Назад", "Teleporte: Voltar", "Teleport: Terug", "Teleport: Zurück"}},
         {"tp_xyz", {"Teleport to Custom XYZ", "انتقل لإحداثيات XYZ", "Teletransportar a XYZ", "Телепорт по XYZ", "Teleportar para XYZ", "Teleport naar XYZ", "Zu XYZ teleportieren"}},
+        {"add_xp", {"+5,000 XP", "+5,000 خبرة", "+5,000 XP", "+5,000 Опыта", "+5,000 XP", "+5,000 XP", "+5.000 EP"}},
         {"copy_pos", {"Copy Live Pos to XYZ", "انسخ مكاني الحالي", "Copiar Posición Actual", "Копировать позицию", "Copiar Posição Atual", "Kopieer Huidige Positie", "Aktuelle Position kopieren"}},
 
         {"lock_time", {"Lock Time", "تثبيت الوقت", "Bloquear Hora", "Заморозить время", "Travar Hora", "Tijd Vergrendelen", "Zeit sperren"}},
@@ -273,6 +275,30 @@ const std::unordered_map<std::string, TranslationEntry>& GetDict() {
         {"quick_save", {"Quick Save Open World", "حفظ سريع للعالم", "Guardado Rápido", "Быстрое сохранение", "Salvamento Rápido", "Snel Opslaan", "Schnellspeichern"}},
 
         {"language_lbl", {"Language", "اللغة", "Idioma", "Язык", "Idioma", "Taal", "Sprache"}},
+
+        {"pm_fwd_back", {"Move Forward / Backward", "الحركة للأمام / للخلف", "Mover Adelante / Atrás", "Движение Вперёд / Назад", "Mover Frente / Trás", "Vooruit / Achteruit", "Vorwärts / Rückwärts"}},
+        {"pm_strafe", {"Strafe Left / Right", "الحركة لليسار / لليمين", "Mover Izquierda / Derecha", "Движение Влево / Вправо", "Mover Esquerda / Direita", "Links / Rechts", "Links / Rechts"}},
+        {"pm_angle", {"Camera Angle (Up / Down / Left / Right): Arrow Keys", "زاوية الكاميرا (فوق / تحت / يمين / شمال): الأسهم", "Ángulo de Cámara: Flechas", "Угол камеры: Стрелки", "Ângulo da Câmera: Setas", "Camerahoek: Pijltjestoetsen", "Kamerawinkel: Pfeiltasten"}},
+        {"pm_alt", {"Move Altitude Up / Down", "الارتفاع لأعلى / لأسفل", "Subir / Bajar Altitud", "Высота Вверх / Вниз", "Subir / Descer Altitude", "Hoogte Omhoog / Omlaag", "Höhe Hoch / Runter"}},
+        {"pm_mouse", {"Mouse Look (Optional): Hold Right Mouse Button", "التحكم بالماوس: اضغط كليك يمين", "Mirar con Ratón: Mantener Clic Derecho", "Обзор мышью: Удерживать ПКМ", "Olhar com Mouse: Segurar Botão Direito", "Muis Kijken: Rechtermuisknop inhouden", "Maus-Umsicht: Rechte Maustaste halten"}},
+        {"pm_speed", {"Fast / Slow Speed: Shift / Ctrl", "سرعة عالية / بطيئة: Shift / Ctrl", "Velocidad Rápida / Lenta: Shift / Ctrl", "Быстро / Медленно: Shift / Ctrl", "Velocidade Rápida / Lenta: Shift / Ctrl", "Snel / Langzaam: Shift / Ctrl", "Schnell / Langsam: Shift / Strg"}},
+
+        {"hdr_hotkeys", {"Hotkeys (Type key name like F7, Insert, Space + Enter)", "الاختصارات (اكتب اسم الزر واضغط Enter)", "Atajos (Escribe tecla y pulsa Enter)", "Клавиши (Введите клавишу и Enter)", "Atalhos (Digite a tecla e Enter)", "Sneltoetsen (Typ toets en druk Enter)", "Tastenkürzel (Taste eingeben + Enter)"}},
+        {"hk_toggle_menu", {"Toggle Menu", "فتح/قفل القائمة", "Alternar Menú", "Открыть/закрыть меню", "Alternar Menu", "Menu Schakelen", "Menü umschalten"}},
+        {"hk_toggle_photo", {"Toggle Photo Mode", "تفعيل وضع التصوير", "Alternar Modo Foto", "Фоторежим", "Alternar Modo Foto", "Fotomodus Schakelen", "Fotomodus umschalten"}},
+        {"hk_capture", {"Capture Photo PNG", "تصوير PNG", "Capturar PNG", "Снять PNG", "Capturar PNG", "PNG Opslaan", "PNG aufnehmen"}},
+        {"hk_tp_marker", {"Teleport to Marker", "انتقال للعلامة", "Teletransporte al Marcador", "Телепорт к метке", "Teleportar ao Marcador", "Teleport naar Markering", "Zur Markierung teleportieren"}},
+        {"hdr_photo_keys", {"Photo Mode Movement Keys", "أزرار حركة وضع التصوير", "Teclas de Modo Foto", "Клавиши фоторежима", "Teclas do Modo Foto", "Fotomodus Toetsen", "Fotomodus-Tasten"}},
+        {"hk_p_fwd", {"Photo Forward", "تصوير للأمام", "Foto Adelante", "Фото Вперёд", "Foto Frente", "Foto Vooruit", "Foto Vorwärts"}},
+        {"hk_p_back", {"Photo Backward", "تصوير للخلف", "Foto Atrás", "Фото Назад", "Foto Trás", "Foto Achteruit", "Foto Rückwärts"}},
+        {"hk_p_left", {"Photo Left", "تصوير لليسار", "Foto Izquierda", "Фото Влево", "Foto Esquerda", "Foto Links", "Foto Links"}},
+        {"hk_p_right", {"Photo Right", "تصوير لليمين", "Foto Derecha", "Фото Вправо", "Foto Direita", "Foto Rechts", "Foto Rechts"}},
+        {"hk_p_up", {"Photo Up", "تصوير لأعلى", "Foto Arriba", "Фото Вверх", "Foto Cima", "Foto Omhoog", "Foto Hoch"}},
+        {"hk_p_down", {"Photo Down", "تصوير لأسفل", "Foto Abajo", "Фото Вниз", "Foto Baixo", "Foto Omlaag", "Foto Runter"}},
+
+        {"upd_nexus", {"Update Mod via Nexus mods", "تحديث المود من Nexus Mods", "Actualizar vía Nexus Mods", "Обновить через Nexus Mods", "Atualizar via Nexus Mods", "Update via Nexus Mods", "Mod über Nexus Mods aktualisieren"}},
+        {"upd_github", {"GitHub Page", "صفحة GitHub", "Página de GitHub", "Страница GitHub", "Página do GitHub", "GitHub Pagina", "GitHub-Seite"}},
+        {"upd_links", {"Sensin Links", "روابط Sensin", "Enlaces de Sensin", "Ссылки Sensin", "Links do Sensin", "Sensin Links", "Sensin-Links"}},
     };
     return d;
 }

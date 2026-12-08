@@ -752,6 +752,10 @@ void TeleportToMapMarker() {
 }
 
 void TeleportToCoords(float x, float y, float z) {
+    if (std::fabs(g_state.liveCamPos.x) > 0.1f || std::fabs(g_state.liveCamPos.y) > 0.1f) {
+        g_state.prevTeleportPos = g_state.liveCamPos;
+        g_state.hasPrevTeleportPos = true;
+    }
     char buf[512]{};
     // Safe TeleportEntityPos with 3-element Lua vector {x, y, z} and SetEntityPosition(p, axis, val)
     snprintf(buf, sizeof(buf),
@@ -763,6 +767,16 @@ void TeleportToCoords(float x, float y, float z) {
     char msg[96]{};
     snprintf(msg, sizeof(msg), "%.1f, %.1f, %.1f", x, y, z);
     FeatureTracker::Record("Teleport", "Teleport to Coords", msg);
+}
+
+void TeleportBack() {
+    if (!g_state.hasPrevTeleportPos) {
+        Logger::Warn("No previous teleport position saved yet.");
+        return;
+    }
+    Vec3 target = g_state.prevTeleportPos;
+    TeleportToCoords(target.x, target.y, target.z);
+    FeatureTracker::Record("Teleport", "Teleport Back", "Returned to previous position");
 }
 
 void ApplyTimeOfDay(float hour, bool lock) {

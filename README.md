@@ -74,11 +74,11 @@ It automatically detects whether you launch **`farcry3_d3d11.exe` / `fc3_blooddr
   - *Important Weapon Note*: **Give Selected Weapon** might not work with every weapon, and if you already have 4 weapons equipped it may not replace them — in that case, visit a store on the map to swap/replace the weapons you want.
 - **Camera & FOV**: **On-Foot + Vehicles FOV** slider with Reset button. *(Note: Far Cry 3 uses a single global FOV override for both on-foot and vehicles, so one shared slider controls both. 3rd-person camera was also intentionally removed because Far Cry 3 is not designed for 3rd-person — player animations, viewmodels, and camera clipping look awful in 3rd-person.)*
 - **Photo Mode**: Free-Cam + `F9` HUD-less PNG capture. *(Honest Note: Photo Mode is not perfect by any means. We tried 4–5+ times to improve world freeze and controls and it is still rough, so it may be useful in some situations and is included if you want it.)*
-- **Teleport**: Teleport to Custom Map Marker (`F10`), Custom XYZ Teleport.
+- **Teleport**: Teleport to Custom Map Marker (`F10`), `Teleport: Back` (return to previous position), Custom XYZ Teleport.
 - **Time & Weather**: Time of Day (0-24h) + Lock Time, Storm Toggle & Intensity, Sun Yaw, Reset Weather to Natural.
 - **World & Graphics**: Hide HUD, Hide Tag Icons, Disable DOF/Motion Blur/SSAO, Native FPS Counter Overlay.
 - **Progression, Tools & Update Tab**: Add XP, Add Skill Points, Unlock All Skills/Crafting/Menus/Tattoo, Console & Lua Command Runner, Live Log Viewer, and a dedicated **Update** tab (Nexus Mods, GitHub Page, Sensin Links).
-- **Far Cry 3: Blood Dragon Profile (Automatic)**: Using the exact same `dinput8.dll` in `Far Cry 3 - Blood Dragon\bin\` displays a cyber-cyan Blood Dragon menu with God Mode, Unlimited Ammo, Money, FP Weapon Camera Offsets, FOV, Photo Mode, and Teleport. *(Note: Time of Day options are intentionally omitted in Blood Dragon because the entire game is set in one fixed time/aesthetic.)*
+- **Far Cry 3: Blood Dragon Profile (Automatic)**: Using the exact same `dinput8.dll` in `Far Cry 3 - Blood Dragon\bin\` displays a cyber-cyan Blood Dragon menu with God Mode, Hidden from Enemies & Animals (`-zombieai`), Full Armor, Medkit, Add XP, Unlimited Ammo, Money, FP Weapon Camera Offsets, FOV, Photo Mode, and Teleport (including `Teleport: Back`). *(Note: Time of Day options are intentionally omitted in Blood Dragon because the entire game is set in one fixed time/aesthetic.)*
 
 ---
 

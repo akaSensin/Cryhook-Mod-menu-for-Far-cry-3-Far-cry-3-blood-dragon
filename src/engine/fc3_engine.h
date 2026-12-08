@@ -62,6 +62,8 @@ struct ModState {
     bool alwaysHighlightEnemies = false; // tagging_forced
     bool hasMapMarker = false;
     Vec3 mapMarkerPos{0.0f, 0.0f, 0.0f};
+    bool hasPrevTeleportPos = false;
+    Vec3 prevTeleportPos{0.0f, 0.0f, 0.0f};
 
     // Time & Weather
     float timeOfDay = 12.0f;
@@ -119,6 +121,7 @@ void EquipSelectedWeaponWithMods();
 void EquipBestLoadout();
 void TeleportToMapMarker();
 void TeleportToCoords(float x, float y, float z);
+void TeleportBack();
 void ApplyTimeOfDay(float hour, bool lock);
 void ApplyWeather();
 void ResetWeatherToNatural();

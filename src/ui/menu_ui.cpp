@@ -206,12 +206,12 @@ void DrawPhotoModeSubTab(ModState& st, ModConfig& cfg) {
     ImGui::TextDisabled("(Hotkey: %s -> Far Cry 3\\Screenshots\\)", Config::GetKeyName(cfg.keyPhotoCapture).c_str());
 
     SectionHeader(Loc::T("hdr_photo_controls"));
-    ImGui::BulletText("Move Forward / Backward: %s / %s", Config::GetKeyName(cfg.keyPhotoForward).c_str(), Config::GetKeyName(cfg.keyPhotoBackward).c_str());
-    ImGui::BulletText("Strafe Left / Right: %s / %s", Config::GetKeyName(cfg.keyPhotoLeft).c_str(), Config::GetKeyName(cfg.keyPhotoRight).c_str());
-    ImGui::BulletText("Camera Angle (Look Up / Down / Left / Right): Arrow Keys (Up / Down / Left / Right)");
-    ImGui::BulletText("Move Altitude Up / Down: %s / %s", Config::GetKeyName(cfg.keyPhotoUp).c_str(), Config::GetKeyName(cfg.keyPhotoDown).c_str());
-    ImGui::BulletText("Mouse Look (Optional): Hold Right Mouse Button + Move Mouse");
-    ImGui::BulletText("Fast / Slow Speed: Shift / Ctrl");
+    ImGui::BulletText("%s: %s / %s", Loc::T("pm_fwd_back"), Config::GetKeyName(cfg.keyPhotoForward).c_str(), Config::GetKeyName(cfg.keyPhotoBackward).c_str());
+    ImGui::BulletText("%s: %s / %s", Loc::T("pm_strafe"), Config::GetKeyName(cfg.keyPhotoLeft).c_str(), Config::GetKeyName(cfg.keyPhotoRight).c_str());
+    ImGui::BulletText("%s", Loc::T("pm_angle"));
+    ImGui::BulletText("%s: %s / %s", Loc::T("pm_alt"), Config::GetKeyName(cfg.keyPhotoUp).c_str(), Config::GetKeyName(cfg.keyPhotoDown).c_str());
+    ImGui::BulletText("%s", Loc::T("pm_mouse"));
+    ImGui::BulletText("%s", Loc::T("pm_speed"));
 }
 
 void DrawTeleportMapSubTab(ModState& st, ModConfig& cfg) {
@@ -226,6 +226,11 @@ void DrawTeleportMapSubTab(ModState& st, ModConfig& cfg) {
     if (ImGui::Button(Loc::T("tp_marker"))) FC3Engine::TeleportToMapMarker();
     ImGui::SameLine();
     ImGui::TextDisabled("(Hotkey: %s)", Config::GetKeyName(cfg.keyTeleportMarker).c_str());
+    if (st.hasPrevTeleportPos) {
+        if (ImGui::Button(Loc::T("tp_back"))) FC3Engine::TeleportBack();
+        ImGui::SameLine();
+        ImGui::TextDisabled("(%.1f, %.1f, %.1f)", st.prevTeleportPos.x, st.prevTeleportPos.y, st.prevTeleportPos.z);
+    }
 
     SectionHeader(Loc::T("hdr_custom_xyz"));
     static float customXYZ[3] = {0.0f, 0.0f, 100.0f};
@@ -308,55 +313,55 @@ void DrawWorldGraphicsSubTab(ModState& st) {
 }
 
 void DrawUpdateTab() {
-    SectionHeader("Updates & Links");
+    SectionHeader(Loc::T("hdr_updates"));
     ImGui::Text("CryHook - Made by sensin or akasensin on GitHub");
     ImGui::Spacing();
-    if (ImGui::Button("Update Mod via Nexus mods", ImVec2(240.0f, 0.0f))) {
+    if (ImGui::Button(Loc::T("upd_nexus"), ImVec2(260.0f, 0.0f))) {
         OpenUrl("https://www.nexusmods.com/profile/Itssensin/mods");
     }
-    if (ImGui::Button("GitHub Page", ImVec2(240.0f, 0.0f))) {
+    if (ImGui::Button(Loc::T("upd_github"), ImVec2(260.0f, 0.0f))) {
         OpenUrl("https://github.com/akaSensin");
     }
-    if (ImGui::Button("Sensin Links", ImVec2(240.0f, 0.0f))) {
+    if (ImGui::Button(Loc::T("upd_links"), ImVec2(260.0f, 0.0f))) {
         OpenUrl("https://bio.site/Sensin.mod");
     }
 }
 
 void DrawProgressionSubTab() {
-    SectionHeader("Progression & Unlocks");
+    SectionHeader(Loc::T("hdr_prog"));
     if (ImGui::Button("+5,000 XP")) FC3Engine::AddXP(5000);
     ImGui::SameLine();
     if (ImGui::Button("+10 Skill Points")) FC3Engine::AddSkillPoints(10);
     ImGui::SameLine();
-    if (ImGui::Button("Unlock All Skills, Crafting & Menus")) FC3Engine::UnlockAllSkillsAndCrafting();
-    if (ImGui::Button("Unlock Whole Tattoo")) {
+    if (ImGui::Button(Loc::T("unlock_all_skills"))) FC3Engine::UnlockAllSkillsAndCrafting();
+    if (ImGui::Button(Loc::T("unlock_tattoo"))) {
         FC3Engine::ExecLua("local p=GetPlayerId(0); if p and EnableWholeTattoo then EnableWholeTattoo(p,true) end");
         FeatureTracker::Record("Progression", "Unlock Whole Tattoo", "Clicked");
     }
     ImGui::SameLine();
-    if (ImGui::Button("Quick Save Open World")) {
+    if (ImGui::Button(Loc::T("quick_save"))) {
         FC3Engine::ExecLua("if SaveOpenWorld then SaveOpenWorld() end");
         FeatureTracker::Record("Progression", "Quick Save Open World", "Clicked");
     }
 }
 
 void DrawHotkeysSubTab(ModConfig& cfg) {
-    SectionHeader("Hotkeys (Type key name like F7, Insert, Space, W + press Enter)");
-    HotkeyInput("Toggle Menu", cfg.keyToggleMenu);
+    SectionHeader(Loc::T("hdr_hotkeys"));
+    HotkeyInput(Loc::T("hk_toggle_menu"), cfg.keyToggleMenu);
 #if 0 // No-Clip disabled for now (kept in codebase)
     HotkeyInput("Toggle No-Clip", cfg.keyNoClip);
 #endif
-    HotkeyInput("Toggle Photo Mode", cfg.keyPhotoMode);
-    HotkeyInput("Capture Photo PNG", cfg.keyPhotoCapture);
-    HotkeyInput("Teleport to Marker", cfg.keyTeleportMarker);
+    HotkeyInput(Loc::T("hk_toggle_photo"), cfg.keyPhotoMode);
+    HotkeyInput(Loc::T("hk_capture"), cfg.keyPhotoCapture);
+    HotkeyInput(Loc::T("hk_tp_marker"), cfg.keyTeleportMarker);
 
-    SectionHeader("Photo Mode Movement Keys");
-    HotkeyInput("Photo Forward", cfg.keyPhotoForward);
-    HotkeyInput("Photo Backward", cfg.keyPhotoBackward);
-    HotkeyInput("Photo Left", cfg.keyPhotoLeft);
-    HotkeyInput("Photo Right", cfg.keyPhotoRight);
-    HotkeyInput("Photo Up", cfg.keyPhotoUp);
-    HotkeyInput("Photo Down", cfg.keyPhotoDown);
+    SectionHeader(Loc::T("hdr_photo_keys"));
+    HotkeyInput(Loc::T("hk_p_fwd"), cfg.keyPhotoForward);
+    HotkeyInput(Loc::T("hk_p_back"), cfg.keyPhotoBackward);
+    HotkeyInput(Loc::T("hk_p_left"), cfg.keyPhotoLeft);
+    HotkeyInput(Loc::T("hk_p_right"), cfg.keyPhotoRight);
+    HotkeyInput(Loc::T("hk_p_up"), cfg.keyPhotoUp);
+    HotkeyInput(Loc::T("hk_p_down"), cfg.keyPhotoDown);
 }
 
 void DrawDiagnosticsSubTab() {
@@ -405,11 +410,21 @@ void DrawBloodDragonPlayerWeaponsTab(ModState& st) {
         FC3Engine::ExecConsole(st.godMode ? "cheat_GodMode 1" : "cheat_GodMode 0");
         FeatureTracker::Record("Player", "God Mode", st.godMode ? "ON" : "OFF");
     }
+    bool hidden = st.hiddenFromEnemies;
+    if (ImGui::Checkbox(Loc::T("hidden_zombie"), &hidden)) {
+        FC3Engine::SetHiddenFromEnemies(hidden);
+    }
     if (ImGui::Checkbox(Loc::T("freeze_money"), &st.infiniteMoneyFreeze)) {
         if (st.infiniteMoneyFreeze) FC3Engine::ExecLua("local p=GetPlayerId(0); if p and SetPlayerMoney then SetPlayerMoney(p, 999999) end");
         FeatureTracker::Record("Player", "Freeze Max Money", st.infiniteMoneyFreeze ? "ON" : "OFF");
     }
     if (ImGui::Button(Loc::T("add_money"))) FC3Engine::AddMoney(10000);
+    ImGui::SameLine();
+    if (ImGui::Button(Loc::T("full_armor"))) FC3Engine::GiveArmor(100.0f);
+    ImGui::SameLine();
+    if (ImGui::Button(Loc::T("medkit"))) FC3Engine::GiveMedkits(5);
+    ImGui::SameLine();
+    if (ImGui::Button(Loc::T("add_xp"))) FC3Engine::AddXP(5000);
 
     SectionHeader(Loc::T("hdr_wep_ammo"));
     if (ImGui::Checkbox(Loc::T("inf_ammo"), &st.unlimitedAmmo)) {
